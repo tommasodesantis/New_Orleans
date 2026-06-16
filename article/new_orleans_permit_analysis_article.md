@@ -2,7 +2,7 @@
 
 This analysis was prepared to help New Orleans residents, applicants, builders, and public observers understand what the city's public permit data says about application-to-issuance timelines, unsuccessful terminal outcomes, open application age, fees, and project-description signals.
 
-Analysis by Tommaso De Santis, data analyst. Similar analyses for other jurisdictions in Louisiana and other states, as well as machine learning models to predict delays and review times, are available upon request by contacting info@optimizmsolutions.com. To stay updated about future analyses, follow Optimizm Solutions on LinkedIn.
+Analysis by **Tommaso De Santis**, data analyst. Similar analyses for other jurisdictions in Louisiana and other states, as well as machine learning models to predict delays and review times, are available upon request by contacting **info@optimizmsolutions.com**. To stay updated about future analyses, follow [Optimizm Solutions on LinkedIn](https://www.linkedin.com/company/optimizm-solutions).
 
 ## Source data
 
